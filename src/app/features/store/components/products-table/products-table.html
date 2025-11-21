@@ -1,0 +1,21 @@
+<table class="products-table">
+  <thead>
+    <tr>
+      <th>Producto</th>
+      <th>Cantidad</th>
+      <th>IVA</th>
+      <th>Precio</th>
+      <th>Pedido</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let p of products">
+      <td>{{ p.name }}</td>
+      <td>{{ p.quantity }}</td>
+      <td>{{ p.iva }}%</td>
+      <td>${{ p.price }}</td>
+      <td>{{ p.ordered ? 'SI' : 'NO' }}</td>
+    </tr>
+  </tbody>
+</table>
